@@ -1,0 +1,7 @@
+import { getPosts } from '$lib/posts';
+import type { PageServerLoad } from './$types';
+
+export const load: PageServerLoad = async ({ fetch }) => {
+  const posts = await getPosts(fetch);
+  return { posts };
+};
