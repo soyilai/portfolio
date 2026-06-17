@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { page } from '$app/stores';
   import type { PageData } from './$types';
 
   let { data }: { data: PageData } = $props();
@@ -6,6 +7,12 @@
 
 <svelte:head>
   <title>{data.ok ? `${data.post.title} — Ilai` : 'Not found — Ilai'}</title>
+  {#if data.ok}
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="{data.post.title}" />
+    <meta property="og:description" content="{data.post.description}" />
+    <meta property="og:url" content="{$page.url.href}" />
+  {/if}
 </svelte:head>
 
 <div class="max-w-2xl mx-auto">
