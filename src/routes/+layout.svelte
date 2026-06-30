@@ -32,6 +32,7 @@
   <meta property="og:site_name" content="Ilai" />
   <meta property="og:title" content="Full-stack developer" />
   <meta property="og:description" content="Full-stack developer from Xalapa, Mexico. Building with TypeScript, React, Svelte, and C++." />
+  <link rel="alternate" type="application/rss+xml" title="SoyIlai" href="/rss" />
 </svelte:head>
 
 {#if !isHome}
