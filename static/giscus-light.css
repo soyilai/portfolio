@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Geist+Mono:wght@400;500&display=swap');
+
+main {
+  --color-prettylights-syntax-comment: #6b7280;
+  --color-prettylights-syntax-constant: #0f766e;
+  --color-prettylights-syntax-entity: #7c3aed;
+  --color-prettylights-syntax-storage-modifier-import: #1e1e2e;
+  --color-prettylights-syntax-entity-tag: #047857;
+  --color-prettylights-syntax-keyword: #be123c;
+  --color-prettylights-syntax-string: #1d4ed8;
+  --color-prettylights-syntax-variable: #9a3412;
+  --color-prettylights-syntax-brackethighlighter-unmatched: #9f1239;
+  --color-prettylights-syntax-invalid-illegal-text: #f6efe2;
+  --color-prettylights-syntax-invalid-illegal-bg: #9f1239;
+  --color-prettylights-syntax-carriage-return-text: #f6efe2;
+  --color-prettylights-syntax-carriage-return-bg: #be123c;
+  --color-prettylights-syntax-string-regexp: #047857;
+  --color-prettylights-syntax-markup-list: #78350f;
+  --color-prettylights-syntax-markup-heading: #0d9488;
+  --color-prettylights-syntax-markup-italic: #1e1e2e;
+  --color-prettylights-syntax-markup-bold: #1e1e2e;
+  --color-prettylights-syntax-markup-deleted-text: #9f1239;
+  --color-prettylights-syntax-markup-deleted-bg: #fecdd3;
+  --color-prettylights-syntax-markup-inserted-text: #047857;
+  --color-prettylights-syntax-markup-inserted-bg: #d1fae5;
+  --color-prettylights-syntax-markup-changed-text: #9a3412;
+  --color-prettylights-syntax-markup-changed-bg: #fed7aa;
+  --color-prettylights-syntax-markup-ignored-text: #f6efe2;
+  --color-prettylights-syntax-markup-ignored-bg: #0f766e;
+  --color-prettylights-syntax-meta-diff-range: #7c3aed;
+  --color-prettylights-syntax-brackethighlighter-angle: #6b7280;
+  --color-prettylights-syntax-sublimelinter-gutter-mark: #9ca3af;
+  --color-prettylights-syntax-constant-other-reference-link: #1d4ed8;
+  --color-btn-text: #1e1e2e;
+  --color-btn-bg: #f6efe2;
+  --color-btn-border: #1e1e2e14;
+  --color-btn-shadow: 0 1px 0 #1e1e2e0a;
+  --color-btn-inset-shadow: inset 0 1px 0 #ffffff40;
+  --color-btn-hover-bg: #f0e8d9;
+  --color-btn-hover-border: #1e1e2e1a;
+  --color-btn-active-bg: #f0e8d9;
+  --color-btn-active-border: #1e1e2e1a;
+  --color-btn-selected-bg: #f0e8d9;
+  --color-btn-primary-text: #ffffff;
+  --color-btn-primary-bg: #0d9488;
+  --color-btn-primary-border: #1e1e2e14;
+  --color-btn-primary-shadow: 0 1px 0 #1e1e2e1a;
+  --color-btn-primary-inset-shadow: inset 0 1px 0 #ffffff08;
+  --color-btn-primary-hover-bg: #0f766e;
+  --color-btn-primary-hover-border: #1e1e2e14;
+  --color-btn-primary-selected-bg: #0f766e;
+  --color-btn-primary-selected-shadow: inset 0 1px 0 #1e1e2e14;
+  --color-btn-primary-disabled-text: #ffffffb3;
+  --color-btn-primary-disabled-bg: #99f6e4;
+  --color-btn-primary-disabled-border: #1e1e2e14;
+  --color-action-list-item-default-hover-bg: #d1d5db40;
+  --color-segmented-control-bg: #f0e8d9;
+  --color-segmented-control-button-bg: #ffffff;
+  --color-segmented-control-button-selected-border: #6b7280;
+  --color-fg-default: #1e1e2e;
+  --color-fg-muted: #6b7280;
+  --color-fg-subtle: #6b7280;
+  --color-canvas-default: #ffffff;
+  --color-canvas-overlay: #ffffff;
+  --color-canvas-inset: #f6efe2;
+  --color-canvas-subtle: #f6efe2;
+  --color-border-default: #d1d5db;
+  --color-border-muted: #e5e7eb;
+  --color-neutral-muted: #6b728014;
+  --color-accent-fg: #0d9488;
+  --color-accent-emphasis: #0d9488;
+  --color-accent-muted: #0d948840;
+  --color-accent-subtle: #0d948814;
+  --color-success-fg: #059669;
+  --color-attention-fg: #d97706;
+  --color-attention-muted: #d9770640;
+  --color-attention-subtle: #fde68a40;
+  --color-danger-fg: #dc2626;
+  --color-danger-muted: #dc262640;
+  --color-danger-subtle: #fca5a52b;
+  --color-primer-shadow-inset: inset 0 1px 0 #d1d5db33;
+  --color-scale-gray-1: #f0e8d9;
+  --color-scale-blue-1: #99f6e4;
+  --color-social-reaction-bg-hover: var(--color-scale-gray-1);
+  --color-social-reaction-bg-reacted-hover: var(--color-scale-blue-1);
+}
+
+main {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+main .gsc-comment-box,
+main .gsc-comment {
+  border-radius: 0.5rem;
+}
+
+main .gsc-comment-box-tabs button,
+main .gsc-header button,
+main .gsc-tabs button,
+main .gsc-reactions button {
+  border-radius: 0.375rem;
+}
+
+main .gsc-comment-box-textarea {
+  border-radius: 0.5rem;
+}
+
+main .gsc-comment-box-textarea-extras {
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+}
+
+main pre,
+main code,
+main .gsc-comment-box-textarea {
+  font-family: 'Geist Mono', monospace;
+}

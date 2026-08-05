@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Geist+Mono:wght@400;500&display=swap');
+
+main {
+  --color-prettylights-syntax-comment: #94a3b8;
+  --color-prettylights-syntax-constant: #5eead4;
+  --color-prettylights-syntax-entity: #c4b5fd;
+  --color-prettylights-syntax-storage-modifier-import: #e2e8f0;
+  --color-prettylights-syntax-entity-tag: #6ee7b7;
+  --color-prettylights-syntax-keyword: #fda4af;
+  --color-prettylights-syntax-string: #93c5fd;
+  --color-prettylights-syntax-variable: #fdba74;
+  --color-prettylights-syntax-brackethighlighter-unmatched: #fb7185;
+  --color-prettylights-syntax-invalid-illegal-text: #f6efe2;
+  --color-prettylights-syntax-invalid-illegal-bg: #881337;
+  --color-prettylights-syntax-carriage-return-text: #f6efe2;
+  --color-prettylights-syntax-carriage-return-bg: #be123c;
+  --color-prettylights-syntax-string-regexp: #6ee7b7;
+  --color-prettylights-syntax-markup-list: #fcd34d;
+  --color-prettylights-syntax-markup-heading: #2dd4bf;
+  --color-prettylights-syntax-markup-italic: #e2e8f0;
+  --color-prettylights-syntax-markup-bold: #e2e8f0;
+  --color-prettylights-syntax-markup-deleted-text: #fecdd3;
+  --color-prettylights-syntax-markup-deleted-bg: #881337;
+  --color-prettylights-syntax-markup-inserted-text: #a7f3d0;
+  --color-prettylights-syntax-markup-inserted-bg: #064e3b;
+  --color-prettylights-syntax-markup-changed-text: #fed7aa;
+  --color-prettylights-syntax-markup-changed-bg: #7c2d12;
+  --color-prettylights-syntax-markup-ignored-text: #e2e8f0;
+  --color-prettylights-syntax-markup-ignored-bg: #0f766e;
+  --color-prettylights-syntax-meta-diff-range: #c4b5fd;
+  --color-prettylights-syntax-brackethighlighter-angle: #94a3b8;
+  --color-prettylights-syntax-sublimelinter-gutter-mark: #64748b;
+  --color-prettylights-syntax-constant-other-reference-link: #93c5fd;
+  --color-btn-text: #e2e8f0;
+  --color-btn-bg: #1a1a2e;
+  --color-btn-border: #e2e8f01a;
+  --color-btn-shadow: 0 0 #0000;
+  --color-btn-inset-shadow: 0 0 #0000;
+  --color-btn-hover-bg: #20203a;
+  --color-btn-hover-border: #64748b;
+  --color-btn-active-bg: #20203a;
+  --color-btn-active-border: #64748b;
+  --color-btn-selected-bg: #141423;
+  --color-btn-primary-text: #ffffff;
+  --color-btn-primary-bg: #0d9488;
+  --color-btn-primary-border: #e2e8f01a;
+  --color-btn-primary-shadow: 0 0 #0000;
+  --color-btn-primary-inset-shadow: 0 0 #0000;
+  --color-btn-primary-hover-bg: #0f766e;
+  --color-btn-primary-hover-border: #e2e8f01a;
+  --color-btn-primary-selected-bg: #0d9488;
+  --color-btn-primary-selected-shadow: 0 0 #0000;
+  --color-btn-primary-disabled-text: #ffffff80;
+  --color-btn-primary-disabled-bg: #0d948899;
+  --color-btn-primary-disabled-border: #e2e8f01a;
+  --color-action-list-item-default-hover-bg: #94a3b817;
+  --color-segmented-control-bg: #141423;
+  --color-segmented-control-button-bg: #1a1a2e;
+  --color-segmented-control-button-selected-border: #64748b;
+  --color-fg-default: #e2e8f0;
+  --color-fg-muted: #94a3b8;
+  --color-fg-subtle: #64748b;
+  --color-canvas-default: #1a1a2e;
+  --color-canvas-overlay: #1a1a2e;
+  --color-canvas-inset: #141423;
+  --color-canvas-subtle: #141423;
+  --color-border-default: #333347;
+  --color-border-muted: #2a2a3f;
+  --color-neutral-muted: #94a3b814;
+  --color-accent-fg: #2dd4bf;
+  --color-accent-emphasis: #14b8a6;
+  --color-accent-muted: #2dd4bf4d;
+  --color-accent-subtle: #2dd4bf1a;
+  --color-success-fg: #34d399;
+  --color-attention-fg: #fbbf24;
+  --color-attention-muted: #fbbf2440;
+  --color-attention-subtle: #fbbf2426;
+  --color-danger-fg: #fb7185;
+  --color-danger-muted: #fb718540;
+  --color-danger-subtle: #fb71851a;
+  --color-primer-shadow-inset: inset 0 1px 0 #33334733;
+  --color-scale-gray-7: #20203a;
+  --color-scale-blue-8: #134e4a;
+  --color-social-reaction-bg-hover: var(--color-scale-gray-7);
+  --color-social-reaction-bg-reacted-hover: var(--color-scale-blue-8);
+}
+
+main {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+main .gsc-comment-box,
+main .gsc-comment {
+  border-radius: 0.5rem;
+}
+
+main .gsc-comment-box-tabs button,
+main .gsc-header button,
+main .gsc-tabs button,
+main .gsc-reactions button {
+  border-radius: 0.375rem;
+}
+
+main .gsc-comment-box-textarea {
+  border-radius: 0.5rem;
+}
+
+main .gsc-comment-box-textarea-extras {
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+}
+
+main pre,
+main code,
+main .gsc-comment-box-textarea {
+  font-family: 'Geist Mono', monospace;
+}
